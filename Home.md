@@ -4,16 +4,19 @@ A landscape 2D Unity game (Unity 6000.5.10f1, URP 2D, Input System) — a frogge
 
 ## Project status
 
-**v0.11.0 is on the Google Play internal track** (versionCode 112, shipped 2026-09-17 from `a2b5e9f`).
+**v0.12.0 is on the Google Play internal track** (versionCode 113, shipped 2026-09-18 from `eef765d`).
 
 | | |
 |---|---|
 | Shipped | M0 Infrastructure, M1 CI/CD, M5 Level Content — verified-closed |
-| In flight | **M9 Gameplay & UI polish** — code verified, awaiting the owner's device pass |
-| Verification debt | M2, M3, M4, M6 executed but not yet verified |
-| Remaining | M7 Release (Play listing, data-safety forms, 12 testers × 14 days), M8 Audit |
+| In flight | **M9 Gameplay & UI polish** — code verified twice, awaiting the owner's device pass |
+| Queued | **M10 Cleanup & verification debt** — planned, not started |
+| Verification debt | M2, M3, M4, M6 executed but not yet verified (owned by M10) |
+| Remaining | M7 Release (Play listing, data-safety forms, 12 testers × 14 days), M11 Audit |
 
-M9's six stories each hold an open "owner confirms on device" acceptance criterion — which is why v0.11.0 exists: the internal-track build is what makes that pass possible.
+v0.12.0 exists to let the owner close M9's last three acceptance criteria, all of which read "owner confirms on device". Everything it fixes was found by playing the previous build on a phone — the level-time preview, the gator's ride zone, and the gator's missing warning.
+
+A device round has now caught three defects that a full automated verification could not: one lived entirely in the pointer lifecycle, one was a requirements disagreement only the owner could settle, and one was a missing telegraph that no assertion would think to look for.
 
 ## Project invariants
 
